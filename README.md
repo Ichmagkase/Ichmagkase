@@ -6,8 +6,8 @@ I enjoy building tools and applications focusing on high throughput using low le
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,tailwind&theme=dark) |
-| **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=go,fastapi,spring,mongodb,postgres&theme=dark) |
-| **Infra & Tools** | ![Infra](https://skillicons.dev/icons?i=linux,docker,kubernetes,kafka,aws,gcp,firebase,githubactions,ansible&theme=dark) |
+| **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=go,cpp,python,postgres&theme=dark) |
+| **Infra & Tools** | ![Infra](https://skillicons.dev/icons?i=linux,docker,kubernetes,ansible&theme=dark) |
 ---
 
 **My GitHub statistics:**
