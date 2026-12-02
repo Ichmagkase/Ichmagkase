@@ -5,7 +5,7 @@ I enjoy building tools and applications focusing on high throughput using low le
 **My favorite technologies:**
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,tailwind,astro&theme=dark) |
+| **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,tailwind&theme=dark) |
 | **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=go,fastapi,spring,mongodb,postgres&theme=dark) |
 | **Infra & Tools** | ![Infra](https://skillicons.dev/icons?i=linux,docker,kubernetes,kafka,aws,gcp,firebase,githubactions,ansible&theme=dark) |
 ---
