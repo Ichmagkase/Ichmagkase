@@ -1,5 +1,5 @@
 # 🧙 Hello! I'm Zack
-I enjoy building tools and platforms that meet demand. My current interests are in full-stack web development with a focus on cloud technologies and backend systems.
+I enjoy building tools and applications focusing on high throughput using low level control and GPU processing for parallel workloads. My current interests are in high performance DSP using machine learning and CUDA.
 
 ---
 **My favorite technologies:**
