@@ -6,7 +6,7 @@ I enjoy building tools and applications focusing on high throughput using low le
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Frontend** | ![Frontend](https://skillicons.dev/icons?i=react,tailwind&theme=dark) |
-| **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=go,cpp,python,postgres&theme=dark) |
+| **Backend & DB** | ![Backend](https://skillicons.dev/icons?i=go,cpp,c,python,postgres&theme=dark) |
 | **Infra & Tools** | ![Infra](https://skillicons.dev/icons?i=linux,docker,kubernetes,ansible&theme=dark) |
 ---
 
